@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Daily Planner App</string>
+    <string name="login_title">Daily Planner</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_text">Create an account</string>
+    <string name="logo_content_description">Daily Planner Logo</string>
+</resources>
